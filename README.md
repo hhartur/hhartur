@@ -2,7 +2,7 @@
 
 # Artur Carmello
 
-<p>Backend developer</p>
+<p>OW PEG • FullStack developer</p>
 
 <br/>
 
