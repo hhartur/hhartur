@@ -2,7 +2,7 @@
 
 # Artur Carmello
 
-<p>Estudante de informática integrada ao ensino médio · Backend developer em formação</p>
+<p>Backend developer</p>
 
 <br/>
 
