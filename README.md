@@ -1,6 +1,6 @@
 <div align="center">
 
-# Artur Henrique
+# Artur Carmello
 
 <p>Estudante de informática integrada ao ensino médio · Backend developer em formação</p>
 
